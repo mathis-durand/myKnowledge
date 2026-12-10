@@ -7,7 +7,7 @@ tags:
   - interviews
   - incident-response
 cssclasses:
-  - literature-note
+  - draft-note
 full-title: "Expert Insights into Advanced Persistent Threats: Analysis, Attribution, and Challenges"
 abstract:
 processed: false

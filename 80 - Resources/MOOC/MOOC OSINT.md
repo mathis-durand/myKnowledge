@@ -1,6 +1,7 @@
 ---
 tags:
   - mooc
+  - osint
 cssclasses:
   - permanent-note
 ---

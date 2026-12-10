@@ -1,6 +1,7 @@
 ---
 tags:
   - ctf
+  - "#osint"
 cssclasses:
   - permanent-note
 ---

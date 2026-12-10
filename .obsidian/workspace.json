@@ -16,58 +16,44 @@
               "state": {},
               "pinned": true,
               "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "title": "Vue graphique"
             }
           },
           {
-            "id": "b19936c4a4c70f4d",
+            "id": "f373807c8de5786c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "OSINT4FUN.md",
+                "file": "30 - Permanent Notes/writeups/osint4fun - 20261206.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OSINT4FUN"
+              "title": "osint4fun - 20261206"
             }
           },
           {
-            "id": "3e192cb943d9231f",
+            "id": "b318bf8b5a256145",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "40 - Resources/CTF/OSINT-FR ctf.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "OSINT-FR ctf"
-            }
-          },
-          {
-            "id": "13824a3b0b0d1887",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "OSINT4FUN.md",
+                "file": "30 - Permanent Notes/writeups/osint4fun - 20261202.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OSINT4FUN"
+              "title": "osint4fun - 20261202"
             }
           },
           {
-            "id": "c52f1d001c4635fd",
+            "id": "b9d7b411e6de4f28",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20 - Permanent Notes/osint4fun - 20261205.md",
+                "file": "30 - Permanent Notes/writeups/osint4fun - 20261205.md",
                 "mode": "source",
                 "source": false
               },
@@ -76,17 +62,45 @@
             }
           },
           {
-            "id": "4297f286ce4aca8a",
+            "id": "53fbd6c2e7ec2724",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20 - Permanent Notes/osint4fun - 20261206.md",
+                "file": "30 - Permanent Notes/writeups/osint4fun - 20261201.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "osint4fun - 20261206"
+              "title": "osint4fun - 20261201"
+            }
+          },
+          {
+            "id": "0c8d61477e6ac453",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSINT4FUN.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OSINT4FUN"
+            }
+          },
+          {
+            "id": "8f22ac0168d68f00",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "OSINT4FUN.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "OSINT4FUN"
             }
           }
         ]
@@ -114,7 +128,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "Explorateur de fichiers"
             }
           },
           {
@@ -176,7 +190,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Rétroliens"
             }
           },
           {
@@ -239,37 +253,46 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
     }
   },
   "active": "609403741480291f",
   "lastOpenFiles": [
-    "20 - Permanent Notes/osint4fun - 20261206.md",
-    "20 - Permanent Notes/osint4fun - 20261205.md",
-    "20 - Permanent Notes/osint4fun - 20261202.md",
     "OSINT4FUN.md",
+    "70 - MOCs/MOOC.md",
+    "70 - MOCs/CTF.md",
+    "30 - Permanent Notes/writeups/osint4fun - 20261201.md",
+    "80 - Resources/MOOC/MOOC OSINT.md",
+    "30 - Permanent Notes/writeups/osint4fun - 20261205.md",
+    "30 - Permanent Notes/writeups/osint4fun - 20261202.md",
+    "30 - Permanent Notes/writeups/osint4fun - 20261206.md",
+    "90 - Templates/writeup.md",
+    "90 - Templates/draft-notes.md",
+    "30 - Permanent Notes/writeups",
+    "20 - Processed",
+    "00 - Inbox/saha2025expert.md",
+    "00 - Inbox/saha2024adapt.md",
+    "00 - Inbox/perry2019no.md",
     "00 - Inbox/MOOC OSINT.md",
-    "20 - Permanent Notes/osint4fun - 20261201.md",
-    "40 - Resources/MOOC/MOOC OSINT.md",
-    "40 - Resources/CTF/OSINT-FR ctf.md",
-    "30 - MOCs/CTF.md",
-    "40 - Resources",
-    "40 - Resources/MOOC",
-    "40 - Resources/CTF/Root.me.md",
-    "40 - Resources/CTF/Hackropole.md",
-    "20 - Permanent Notes/OSINT-FR.md",
-    "40 - Resources/CTF",
-    "30 - MOCs/OSINT.md",
+    "10 - Processing",
+    "80 - Resources/CTF/OSINT-FR ctf.md",
+    "80 - Resources",
+    "80 - Resources/MOOC",
+    "80 - Resources/CTF/Root.me.md",
+    "80 - Resources/CTF/Hackropole.md",
+    "30 - Permanent Notes/OSINT-FR.md",
+    "80 - Resources/CTF",
+    "70 - MOCs/OSINT.md",
     "30 - MOCs/Untitled"
   ]
 }

@@ -1,7 +1,7 @@
 ---
 tags:
 cssclasses:
-  - literature-note
+  - draft-note
 full-title:
 abstract:
 processed: false

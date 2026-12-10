@@ -7,8 +7,8 @@ tags:
   - clustering
   - threat-intelligence
 cssclasses:
-  - literature-note
-full-title: "ADAPT it! Automating APT Campaign and Group Attribution by Leveraging and Linking Heterogeneous Files"
+  - draft-note
+full-title: ADAPT it! Automating APT Campaign and Group Attribution by Leveraging and Linking Heterogeneous Files
 abstract:
 processed: false
 ---

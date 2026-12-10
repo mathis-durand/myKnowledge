@@ -6,7 +6,7 @@ tags:
   - text
   - classification
 cssclasses:
-  - literature-note
+  - draft-note
 full-title: "NO-DOUBT: Attack Attribution Based On Threat Intelligence Reports"
 abstract:
 processed: false
